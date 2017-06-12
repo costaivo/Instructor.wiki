@@ -1,1 +1,2 @@
-# Welcome to the Instructor wiki!
+# C# Training Session for QA
+
