@@ -26,5 +26,6 @@ dotnet_naming_symbols.method_and_property_symbols.applicable_accessibilities = *
 dotnet_naming_style.pascal_case_style.capitalization = pascal_case
 
 
-
+### Important Links
+https://ardalis.com/roslynator-for-vs-2017
 https://gist.github.com/jmarolf/f53955b5ebc5f8ff8f3ce6ad5f64ce31
