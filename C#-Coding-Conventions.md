@@ -5,6 +5,8 @@
 - Install the [EditorConfig Language Service Extension]() to enable the creation and edition of the .editorconfig file. 
 
 
+root=true
+
 [*.cs]
 csharp_style_var_for_built_in_types = false:error
 dotnet_style_object_initializer = true:warning
@@ -22,6 +24,7 @@ dotnet_naming_symbols.method_and_property_symbols.applicable_kinds           = m
 dotnet_naming_symbols.method_and_property_symbols.applicable_accessibilities = *
 
 dotnet_naming_style.pascal_case_style.capitalization = pascal_case
+
 
 
 https://gist.github.com/jmarolf/f53955b5ebc5f8ff8f3ce6ad5f64ce31
