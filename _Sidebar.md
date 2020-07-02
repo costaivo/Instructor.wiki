@@ -1,1 +1,1 @@
-[Git Tips & Tricks](t)
+[Git Tips & Tricks](https://github.com/costaivo/Instructor/wiki/Git)
